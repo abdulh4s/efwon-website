@@ -90,13 +90,13 @@ export default function Home() {
 
       <HeroSlideshow />
 
-      {/* What We Do — Deployment Test */}
+      {/* What We Do */}
       <section className="bg-background px-6 py-24 sm:py-28">
         <div className="mx-auto grid w-full max-w-7xl px-6 sm:px-8 items-start gap-10 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
           <ScrollReveal direction="left">
             <div>
               <p className="mb-5 text-sm font-semibold uppercase tracking-widest text-primary">
-                What We Do — Deployment Test
+                What We Do
               </p>
 
               <h2 className="max-w-xl text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
@@ -124,7 +124,7 @@ export default function Home() {
                 href="/about#what-we-do"
                 className="inline-flex items-center gap-2 font-semibold text-primary transition-all hover:gap-3"
               >
-                Explore What We Do — Deployment Test
+                Explore What We Do
                 <span aria-hidden="true">→</span>
               </Link>
             </div>
